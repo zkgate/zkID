@@ -1,0 +1,50 @@
+{
+  "name": "@zkterm/zkid",
+  "version": "1.1.1",
+  "description": "Privacy-preserving cryptographic identity system with Ed25519 proofs, AES-256-GCM encryption, and multi-chain blockchain verification (Solana + Starknet). Includes Cairo smart contract for on-chain proof storage.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "build:contract": "cd contracts && scarb build",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Run examples in examples/ folder\" && exit 0"
+  },
+  "keywords": [
+    "zkid",
+    "zero-knowledge",
+    "identity",
+    "ed25519",
+    "stark-curve",
+    "cryptography",
+    "solana",
+    "starknet",
+    "cairo",
+    "blockchain",
+    "multi-chain",
+    "privacy",
+    "proof-of-ownership",
+    "smart-contract"
+  ],
+  "author": "zkTerm",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zkterm/zkid.git"
+  },
+  "dependencies": {
+    "tweetnacl": "^1.0.3",
+    "@solana/web3.js": "^1.95.8",
+    "starknet": "^6.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "dist",
+    "contracts",
+    "README.md",
+    "LICENSE"
+  ]
+}
